@@ -16,7 +16,6 @@
     }
   },
   "plugins": [
-    "openslimedit",
-    "@angdrew/opencode-hashline-plugin"
+    "./plugins"
   ]
 }
