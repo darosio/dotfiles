@@ -1,6 +1,8 @@
 #!/usr/bin/env sh
 #
-# Registers MCP servers for pi (reproduces `pi mcp add ...` on a new machine).
+# pi setup (reproduces on a new machine): installs the `ensure-user-query`
+# extension (guards against Ollama's qwen3.8 `no user query` 500) and
+# registers MCP servers (reproduces `pi mcp add ...`).
 # Idempotent — skips any server already registered in ~/.pi/agent/mcp.json.
 #
 # Prerequisites:
@@ -12,6 +14,13 @@
 #   - bib files present at ZOTERO_BIB_FILES paths
 
 set -eu
+
+# --- Extensions ----------------------------------------------------------------
+# Stow the ensure-user-query extension into ~/.pi/agent/extensions/ (a real dir;
+# only this leaf is symlinked, so it coexists with pi's runtime state). pi reads
+# (never writes) extensions, so a symlink is safe. Idempotent.
+mkdir -p "$HOME/.pi/agent/extensions"
+stow -t "$HOME" pi
 
 add_if_missing() {
   name=$1
