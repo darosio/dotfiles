@@ -1,0 +1,11 @@
+{
+  "defaultModel": "coffeemeist3r/qwen4-35b-iq1s:latest",
+  "defaultProvider": "ollama",
+  "lastChangelogVersion": "1.8.0",
+  "packages": [
+    "npm:@ollama/pi-web-search"
+  ],
+  "tuiMode": "fullscreen",
+  "deviceId": "893030fe-be09-430d-bcfc-87bb492ffdb4",
+  "hideThinkingBlock": false
+}
