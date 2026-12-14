@@ -1,7 +1,7 @@
 {
   "defaultModel": "coffeemeist3r/qwen4-35b-iq1s:latest",
   "defaultProvider": "ollama",
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
     "npm:@ollama/pi-web-search"
   ],
